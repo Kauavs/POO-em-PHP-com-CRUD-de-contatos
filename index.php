@@ -7,9 +7,9 @@ require_once __DIR__ . '/models/ContatoRepository.php';
 require_once __DIR__ . '/controller/ContatoController.php';
 
 try {
-    $db = new Conexaobanco();
-    $repo = new ContatoRepository($db);
-    $controller = new ContatoController($repo);
+    $db = new Conexaobanco(); // Cria uma instância da classe Conexaobanco para gerenciar a conexão com o banco de dados
+    $repo = new ContatoRepository($db); // Cria uma instância do repositório de contatos, passando a conexão com o banco de dados
+    $controller = new ContatoController($repo); // Cria uma instância do controlador de contatos, passando o repositório de contatos
 
     $acao = $_GET['acao'] ?? 'index';
 
