@@ -19,7 +19,6 @@
 
         <header class="topo">
             <h1>Agenda Telefônica</h1>
-            // Link para adicionar um novo contato
             <a class="btn" href="index.php?acao=novo">+ Novo contato</a>
         </header>
 

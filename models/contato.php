@@ -94,10 +94,5 @@ class Contato
         $this->dataCadastro = $dataCadastro;
     }
 
-    public function validar(): void
-    {
-        if ($this->nome === '' || $this->telefone === '') {
-            throw new InvalidArgumentException('Nome e telefone são obrigatórios');
-        }
-    }
+    
 }
